@@ -4,16 +4,16 @@ According to the project specification, the program input is given in the form o
 
 The original prototypes for three functions are as follows:
 
-`int find_intersection_points(struct sphere spheres[], int num_spheres,
-	struct ray r, struct sphere hit_spheres[], 
-	struct point intersection_points[]`
+    int find_intersection_points(struct sphere spheres[], int num_spheres,
+	    struct ray r, struct sphere hit_spheres[], 
+	    struct point intersection_points[]
 
-`struct color cast_ray(struct ray r, struct sphere spheres[], int num_spheres,
-   struct color ambient, struct light light, struct point eye);`
+    struct color cast_ray(struct ray r, struct sphere spheres[], int num_spheres,
+       struct color ambient, struct light light, struct point eye);
 
-`void cast_all_rays(double min_x, double max_x, double min_y, double max_y,
-    int width, int height, struct point eye, struct sphere spheres[],
-    int num_spheres, struct color ambient, struct light light);`
+    void cast_all_rays(double min_x, double max_x, double min_y, double max_y,
+        int width, int height, struct point eye, struct sphere spheres[],
+        int num_spheres, struct color ambient, struct light light);
 
 These functions primarily do the main work associated what color is output to the screen by checking for ray-sphere collisions and printing the appropriate color. As is, the code is rather difficult to read. The repeated of use `struct` everywhere is fairly tough on the eyes and doesn't allow the code to be easily read by humans. 
 
@@ -38,12 +38,12 @@ So, with my design considerations in mind , the new function prototypes and stru
         int picHeight;
      } Canvas;
 
-`int FindIntersectionPoints(Sphere *slist, Ray r, int num, Intersected *list)`
+    int FindIntersectionPoints(Sphere *slist, Ray r, int num, Intersected *list)
 
-`Color castRay(int numHits, Ray r, Intersected *i, Color ambient, Light light, 
-      Sphere *spheres, Point eye, int numSpheres)`
+    Color castRay(int numHits, Ray r, Intersected *i, Color ambient, Light light, 
+          Sphere *spheres, Point eye, int numSpheres)
 
-`void castAllRays(Canvas *pic, Point eye, Sphere *s, Color ambient, Light light, int numSpheres)`
+    void castAllRays(Canvas *pic, Point eye, Sphere *s, Color ambient, Light light, int numSpheres)
 
 ###Other Considerations
 
