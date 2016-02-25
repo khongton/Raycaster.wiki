@@ -1,0 +1,10 @@
+##Reflection
+
+What I've noticed most after going through this project is the difference in how I tackle a problem presented in front of me. While rereading the specification for each part of the project, I can clearly remember how I felt at particular points back when I first read the document. I was initially filled with fear and plenty of confusion, not understanding how to break down a problem into its parts. Looking back, I questioned how I was unable to code a solution to the assignment on hand - the specification had actually written all the logic necessary for the program, so all we needed to do was to put all the steps in the right order.
+
+One particular segment that brought back many memories was writing the algorithm for a ray-sphere collision. While I was taking the course, trying to implement that algorithm was absolutely mind blowing; even though the steps were written right in front of me, it felt like I was reading a foreign language. The logic essentially computes the roots of a given quadratic equation to determine if any point along a ray intersects a given sphere - which isn't difficult to understand at a core level, but I clearly remember how overwhelming it felt at the time to write this in code. 
+
+I think the biggest cause of that overwhelming feeling was still managing to understand how code interacted with the computer while trying to not make syntactical errors. There was a disconnect in what I understood from the specification versus what the computer understood from me. In retrospect, I simply didn't have enough experience with programming to understand the difference in those viewpoints. It's only now that I can understand that disconnect and identify the causes of it. 
+
+Looking back, I can really appreciate how well-designed the project is for first time programmers, though I will still say it's rather daunting. I'm glad to have completed this project, for the sake of my own benefit, and as a way to confidently say that I've grown quite a bit as a programmer since I started.
+
