@@ -1,5 +1,3 @@
-##Design Considerations
-
 According to the project specification, the program input is given in the form of 11 double-floating point numbers per line in a text file. Each of those numbers corresponds to a particular aspect of the sphere. Using these 11 numbers, we can do whatever we want to produce images of light rays being cast into the scene.
 
 ###Original Specification Design
