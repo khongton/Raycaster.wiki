@@ -1,4 +1,4 @@
-#Usage
+# Usage
 
 This raycaster was written and compiled using a Unix server. As such, the usage instructions will be for Unix based compilation. The compiler used was gcc. The flags (in no particular order) were: -std=c99 -Wall -Werror -pedantic. C99 was used because I was mostly comfortable writing in it. The reason I didn't like C89/ANSI C is because it didn't allow for variable declarations to be within loop declarations.
 
